@@ -1,0 +1,58 @@
+/* Retro Breaking Bad-inspired styles */
+
+.about-retro {
+  background: #1ba11a url('http://www.savewalterwhite.com/img/tile.png') top left repeat;
+  font-family: Comic Sans, Comic Sans MS, cursive;
+  margin: 0;
+  padding: 0;
+  margin: 0 auto;
+  padding: 20px;
+  text-align: center;
+  max-width: 965px;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.15);
+}
+.about-retro h1 {
+  color: #FFF;
+  font-family: Times, Helvetica, sans-serif;
+  font-size: 72px;
+  margin: 0;
+  padding-top: 12px;
+}
+.about-retro h3 {
+  color: #ffe066;
+  font-size: 2rem;
+  margin: 0 0 24px 0;
+}
+.about-retro .img-row {
+  list-style: none;
+  padding: 0;
+  margin: 16px 0;
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+}
+.about-retro .img-row li {
+  display: inline-block;
+}
+.about-retro .img-row img {
+  border-radius: 12px;
+  border: 3px solid #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+}
+.about-retro .about-copy {
+  color: #fff;
+  font-size: 1.1rem;
+  margin: 18px auto;
+  max-width: 700px;
+  text-align: left;
+  background: rgba(0,0,0,0.25);
+  padding: 16px 24px;
+  border-radius: 8px;
+}
+.about-retro .highlight {
+  color: #ffe066;
+}
+.about-retro .justify {
+  text-align: justify;
+}

@@ -1,38 +1,122 @@
-.App {
-  text-align: center;
-}
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.home-image-row-scroll {
+  width: 100vw;
+  max-width: 100%;
+  overflow: hidden;
+  margin-bottom: 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
+.home-image-row-inner {
+  display: flex;
+  gap: 2rem;
+  min-width: 2000px; /* Ensures enough width for seamless scroll */
+  animation: scroll-row 18s linear infinite;
+}
+.home-project-img-scroll {
+  width: 240px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 16px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.10);
+  flex-shrink: 0;
+}
+@keyframes scroll-row {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-1000px); /* Move by half the min-width for seamless loop */
   }
 }
+.home-image-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+.home-project-img {
+  width: 120px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.10);
+  transition: transform 0.5s;
+}
 
-.App-header {
-  background-color: #282c34;
+body {
+  background: #f5f7fa;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+.home-modern {
   min-height: 100vh;
+}
+.home-hero {
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  padding: 4rem 1rem 2rem 1rem;
+  background: linear-gradient(90deg, #0078d4 0%, #61dafb 100%);
+  color: #fff;
+  border-radius: 0 0 32px 32px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.08);
 }
-
-.App-link {
-  color: #61dafb;
+.home-logo {
+  width: 80px;
+  height: 80px;
+  margin-bottom: 24px;
+  filter: drop-shadow(0 2px 8px #0078d4);
 }
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.home-title {
+  font-size: 2.8rem;
+  font-weight: 700;
+  margin: 0;
+}
+.home-subtitle {
+  font-size: 1.5rem;
+  font-weight: 400;
+  margin: 12px 0 0 0;
+  letter-spacing: 1px;
+}
+.home-description {
+  font-size: 1.15rem;
+  font-weight: 400;
+  margin: 18px 0 0 0;
+  max-width: 540px;
+  text-align: center;
+  opacity: 0.95;
+}
+.home-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  margin: 3rem auto;
+  max-width: 1200px;
+}
+.home-card {
+  flex: 1 1 320px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+  padding: 2rem;
+  min-width: 280px;
+}
+.home-card h3 {
+  color: #0078d4;
+  font-size: 1.25rem;
+  margin-bottom: 12px;
+}
+.home-link {
+  color: #0078d4;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+.home-link:hover {
+  color: #005fa3;
 }
